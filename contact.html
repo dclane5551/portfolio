@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact | Danny Lane</title>
 <meta name="description" content="Contact Danny Lane.">
+<meta property="og:title" content="Contact | Danny Lane">
+<meta property="og:description" content="Contact Danny Lane.">
 <link rel="preload" href="fonts/SpaceGrotesk-Variable.woff" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -22,19 +24,20 @@
     <div class="wrap"><div class="contact-grid">
       <div>
         <p class="eyebrow" style="color:var(--blush)">Contact</p>
-        <h1>Let's build something accessible together.</h1>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.</p>
+        <h1 id="contact-h">Let's build something accessible together.</h1>
+        <p>I'm looking for front-end and full-stack developer roles, and I'm open to freelance web projects. The fastest way to reach me is email.</p>
         <ul class="links">
           <li><a href="mailto:dclane5551@gmail.com">Email: dclane5551@gmail.com</a></li>
           <li><a href="https://github.com/dclane5551">GitHub: github.com/dclane5551</a></li>
           <li><a href="https://linkedin.com/in/dclane5551">LinkedIn: linkedin.com/in/dclane5551</a></li>
         </ul>
       </div>
-      <form class="form" novalidate>
+      <form class="form" novalidate data-email="dclane5551@gmail.com">
         <label for="name">Name<input id="name" name="name" autocomplete="name" required></label>
         <label for="email">Email<input id="email" name="email" type="email" autocomplete="email" required></label>
         <label for="msg">Message<textarea id="msg" name="msg" required></textarea></label>
         <div><button class="btn" type="submit">Send message</button></div>
+        <p class="form-note">This opens your email app with your message filled in.</p>
         <p class="form-status" role="status" aria-live="polite"></p>
       </form>
     </div></div>
@@ -47,9 +50,9 @@
     <ul>
       <li><a href="https://github.com/dclane5551">GitHub</a></li>
       <li><a href="https://linkedin.com/in/dclane5551">LinkedIn</a></li>
-      <li><a href="contact.html">Contact</a></li>
+      <li><a href="mailto:dclane5551@gmail.com">Email</a></li>
     </ul>
-    <p>&copy; 2026 Danny Lane. Placeholder build.</p>
+    <p>&copy; 2026 Danny Lane</p>
   </div>
 </footer>
 <script src="main.js"></script>

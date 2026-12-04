@@ -26,12 +26,16 @@
     document.querySelectorAll('.cs-sec').forEach(s => io.observe(s));
   }
 
-  // Contact form (placeholder: not connected to a mail service yet)
+  // Contact form: GitHub Pages has no server, so open the visitor's email app with the message filled in
   const form = document.querySelector('.form');
   if (form) form.addEventListener('submit', e => {
     e.preventDefault();
     const status = form.querySelector('.form-status');
-    if (!form.checkValidity()) { status.textContent = 'Please fill in every field.'; return; }
-    status.textContent = 'Thanks! This form is a placeholder and is not connected yet.';
+    if (!form.checkValidity()) { status.textContent = 'Please fill in every field with a valid email address.'; return; }
+    const name = form.name.value.trim(), email = form.email.value.trim(), msg = form.msg.value.trim();
+    const subject = encodeURIComponent(`Portfolio message from ${name}`);
+    const body = encodeURIComponent(`${msg}\n\n${name}\n${email}`);
+    status.textContent = 'Opening your email app...';
+    window.location.href = `mailto:${form.dataset.email}?subject=${subject}&body=${body}`;
   });
 }

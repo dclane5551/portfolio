@@ -4,20 +4,18 @@ Portfolio website for Danny Lane, a web developer and designer who combines visu
 
 **Live site:** https://dclane5551.github.io/portfolio/
 
-> This is a work-in-progress build. Page structure, branding and accessibility are in place; case study text and images are still placeholders.
-
 ## Pages
 
 - **Home** — intro, selected case studies, about and contact sections
 - **Projects** — all case studies
 - **Case studies** — Civic Threads, Dive's Challenge Maps, AIMBOUND (Objective, Synopsis, Process, Results, Project photos)
 - **About** — bio, skills, experience and education
-- **Contact** — email, GitHub, LinkedIn and a contact form (not connected yet)
+- **Contact** — email, GitHub, LinkedIn and a contact form that opens the visitor's email app with their message filled in
 - **404** — custom "page not found" page
 
 ## Built with
 
-- Hand-coded HTML, CSS and a small amount of vanilla JavaScript (mobile menu, case study section highlighting, contact form placeholder)
+- Hand-coded HTML, CSS and a small amount of vanilla JavaScript (mobile menu, case study section highlighting, contact form)
 - No frameworks or build step: the files in this repo are the website
 - Hosted on GitHub Pages
 
@@ -33,7 +31,7 @@ Portfolio website for Danny Lane, a web developer and designer who combines visu
 | Body | Inter |
 | Labels and details | Space Mono |
 
-Fonts are self-hosted in `/fonts` under the SIL Open Font License (license files included).
+Fonts are self-hosted in `/fonts` under the SIL Open Font License (license files included). Project screenshots are in `/images` as compressed WebP files.
 
 ## Accessibility
 
